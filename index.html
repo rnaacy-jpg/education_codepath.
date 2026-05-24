@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Path</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <!-- External CSS -->
+    <link href="edukasi.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar custom-navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Code Path</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navmenu">
+    <!-- Class Nav-Pill-->
+                <div class="nav-pill">
+                    <a class="nav-link active" href="#home">Home</a>
+                    <a class="nav-link" href="materi-pembelajaran.html">Materi</a>
+                    <a class="nav-link" href="quiz.html">Quiz</a>
+                    <a class="nav-link" href="profil.html">
+                        <i class="bi bi-person-circle"></i> Profil
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <h1>Belajar Coding Lebih Seru</h1>
+    <!-- Class Typing -->
+            <h2 class="typing"></h2>
+            <p>Mulai dari nol sampai jadi developer profesional dengan kurikulum terstruktur.</p>
+            <div class="buttons">
+                <a href="#languages" class="btn-main">Mulai Belajar</a>
+                <a href="#about" class="btn-outline">Explore</a>
+            </div>
+        </div>
+    </section>
+    <br>
+    <!-- STATISTIK SECTION -->
+    <section id="stats" class="stats-section">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="1500">0</h3>
+                        <p class="text-muted text-uppercase fw-bold small">Pengunjung</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="2000">0</h3>
+                        <p class="text-muted text-uppercase fw-bold small">Siswa Aktif</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="120">0</h3>
+                        <p class="text-muted text-uppercase fw-bold small">Mentor Ahli</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4">
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="85">0</h3>
+                        <p class="text-muted text-uppercase fw-bold small">% Kepuasan</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br>
+    <!--CODING-->
+    <section id="about" class="bg-light text-dark py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-4 mb-2">
+                    <img src="coding.jpg" alt="Belajar Coding" class="img-fluid rounded-4 shadow custom-border">
+                </div>
+                <div class="col-lg-8">
+                    <h2 class="mb-4 fw-bold">APA ITU CODING?</h2>
+                    <div class="about-text">
+                        <p>
+                            Coding adalah proses menulis instruksi menggunakan bahasa pemrograman agar komputer dapat
+                            menjalankan perintah tertentu. Instruksi ini disusun dalam bentuk kode yang dipahami oleh
+                            sistem, sehingga komputer bisa melakukan tugas seperti menampilkan halaman website,
+                            menjalankan aplikasi,
+                            atau mengolah data. Bahasa pemrograman yang umum digunakan antara lain HTML, CSS,
+                            JavaScript, Python, dan lainnya.
+                        </p>
+                        <p>
+                            Coding adalah proses menulis instruksi menggunakan bahasa pemrograman agar komputer dapat
+                            menjalankan perintah tertentu. Instruksi ini disusun dalam bentuk kode yang dipahami oleh
+                            sistem, sehingga komputer bisa melakukan tugas seperti menampilkan halaman website,
+                            menjalankan aplikasi, atau mengolah data.
+                            Bahasa pemrograman yang umum digunakan antara lain HTML, CSS, JavaScript, Python, dan
+                            lainnya.
+                        </p>
+                        <p>
+                            Secara sederhana, coding bisa diartikan sebagai bahasa komunikasi antara manusia dan
+                            komputer. Dengan coding, seseorang dapat menciptakan berbagai teknologi seperti website,
+                            aplikasi mobile, game, hingga sistem kecerdasan buatan. Oleh karena itu, kemampuan coding
+                            menjadi salah satu keterampilan penting
+                            di era digital karena hampir semua aspek teknologi modern bergantung pada proses ini.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About Code Path -->
+    <section id="why" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <h2 class="fw-bold">Mengapa Code Path?</h2>
+                <p class="text-muted">Platform terbaik untuk memulai karir digital Anda.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 mb-4 reveal">
+                    <div class="why-card">
+                        <i class="bi bi-lightbulb why-icon text-warning"></i>
+                        <h5 class="fw-bold">Skill Masa Depan</h5>
+                        <p class="small text-muted">Coding adalah skill krusial yang akan terus relevan di perkembangan
+                            industri.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 reveal">
+                    <div class="why-card">
+                        <i class="bi bi-cash-stack why-icon text-success"></i>
+                        <h5 class="fw-bold">Peluang Karir</h5>
+                        <p class="small text-muted">Tingkatkan nilai jual Anda di pasar kerja dengan gaji yang
+                            kompetitif.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 reveal">
+                    <div class="why-card">
+                        <i class="bi bi-rocket-takeoff why-icon text-primary"></i>
+                        <h5 class="fw-bold">Kreativitas</h5>
+                        <p class="small text-muted">Wujudkan ide Anda menjadi aplikasi nyata, website, atau produk
+                            digital.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- MATERI PEMOGRAMAN  -->
+    <section id="languages" class="py-5 bg-light text-dark">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <h2 class="fw-bold">Materi Yang Dipelajari</h2>
+                <p class="text-muted">Teknologi esensial yang akan Anda kuasai.</p>
+            </div>
+            <div class="row g-4">
+                <!-- HTML -->
+                <div class="col-sm-6 col-lg-4 reveal">
+                    <div class="language-card">
+                        <!-- Menggunakan icon font-awesome agar tidak broken image jika file png tidak ada -->
+                        <i class="fab fa-html5 lang-img text-warning" style="font-size: 80px; line-height: 80px;"></i>
+                        <!-- <img src="logo_html.png" class="lang-img" alt="HTML"> -->
+                        <h5 class="fw-bold">HTML</h5>
+                        <p class="small text-muted">Struktur dasar untuk membuat website.</p>
+                        <a href="#" class="btn btn-sm btn-outline-warning">Pelajari</a>
+                    </div>
+                </div>
+                <!-- CSS -->
+                <div class="col-sm-6 col-lg-4 reveal">
+                    <div class="language-card">
+                        <i class="fab fa-css3-alt lang-img text-primary"
+                            style="font-size: 80px; line-height: 80px;"></i>
+                        <h5 class="fw-bold">CSS</h5>
+                        <p class="small text-muted">Mengatur tampilan dan desain website.</p>
+                        <a href="#" class="btn btn-sm btn-outline-primary">Pelajari</a>
+                    </div>
+                </div>
+                <!-- JS -->
+                <div class="col-sm-6 col-lg-4 reveal">
+                    <div class="language-card">
+                        <i class="fab fa-js lang-img text-dark" style="font-size: 80px; line-height: 80px;"></i>
+                        <h5 class="fw-bold">JavaScript</h5>
+                        <p class="small text-muted">Membuat website interaktif dan dinamis.</p>
+                        <a href="#" class="btn btn-sm btn-outline-dark">Pelajari</a>
+                    </div>
+                </div>
+                <!-- Python -->
+                <div class="col-sm-6 col-lg-4 reveal">
+                    <div class="language-card">
+                        <i class="bi bi-filetype-py lang-img text-success"
+                            style="font-size: 80px; line-height: 80px;"></i>
+                        <h5 class="fw-bold">Python</h5>
+                        <p class="small text-muted">Bahasa populer untuk berbagai kebutuhan.</p>
+                        <a href="#" class="btn btn-sm btn-outline-success">Pelajari</a>
+                    </div>
+                </div>
+                <!-- SQL -->
+                <div class="col-sm-6 col-lg-4 reveal">
+                    <div class="language-card">
+                        <i class="fas fa-database lang-img text-info" style="font-size: 80px; line-height: 80px;"></i>
+                        <h5 class="fw-bold">SQL</h5>
+                        <p class="small text-muted">Digunakan untuk mengelola database.</p>
+                        <a href="#" class="btn btn-sm btn-outline-info">Pelajari</a>
+                    </div>
+                </div>
+                <!-- Bootstrap -->
+                <div class="col-sm-6 col-lg-4 reveal">
+                    <div class="language-card">
+                        <i class="fab fa-bootstrap lang-img text-primary"
+                            style="font-size: 80px; line-height: 80px;"></i>
+                        <h5 class="fw-bold">Bootstrap</h5>
+                        <p class="small text-muted">Framework untuk desain web cepat.</p>
+                        <a href="#" class="btn btn-sm btn-outline-dark">Pelajari</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- DOKUMENTASI -->
+    <section id="docs" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <h2 class="fw-bold">Dokumentasi</h2>
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-4 reveal">
+                    <div class="doc-card position-relative">
+                        <span class="doc-badge">Seminar</span>
+                        <img src="seminar.jpg" alt="Seminar">
+                        <div class="p-3">
+                            <h5>Seminar Web Dev 2024</h5>
+                            <p class="small text-muted">Kegiatan offline dihadiri 800+ peserta.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 reveal">
+                    <div class="doc-card position-relative">
+                        <span class="doc-badge bg-warning text-dark">Juara 1</span>
+                        <img src="podium.jpg" alt="Winner">
+                        <div class="p-3">
+                            <h5>Tim "CodeMaster"</h5>
+                            <p class="small text-muted">Berhasil meraih medali emas Hackathon.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 reveal">
+                    <div class="doc-card position-relative">
+                        <span class="doc-badge">Bootcamp</span>
+                        <img src="bootcamp.jpg" alt="Bootcamp">
+                        <div class="p-3">
+                            <h5>Meetup Bandung</h5>
+                            <p class="small text-muted">Sesi mentoring langsung bersama mentor.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- TESTIMONI -->
+    <section class="py-5 bg-light text-dark">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <h2 class="fw-bold">Kata Mereka</h2>
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-4 reveal">
+                    <div class="testimonial-card">
+                        <img src="foto2.jpg" alt="User 1" class="user-img">
+                        <div class="text-warning mb-2">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="fst-italic small">"Dulu gaptek, sekarang jadi Frontend Developer."</p>
+                        <h6 class="fw-bold mt-3">Agatha</h6>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 reveal">–
+                    <div class="testimonial-card">
+                        <img src="foto3.jpg" alt="User 2" class="user-img">
+                        <div class="text-warning mb-2">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-half"></i>
+                        </div>
+                        <p class="fst-italic small">"Fitur seminar offline-nya sangat membantu."</p>
+                        <h6 class="fw-bold mt-3">Nala</h6>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 reveal">
+                    <div class="testimonial-card">
+                        <img src="foto1.jpg" alt="User 3" class="user-img">
+                        <div class="text-warning mb-2">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="fst-italic small">"Platform terbaik untuk belajar Python."</p>
+                        <h6 class="fw-bold mt-3">Rafael</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- FAQ SECTION -->
+<section id="faq" class="py-5">
+    <div class="container">
+        <div class="text-center mb-5 reveal">
+            <h2 class="fw-bold">FAQ</h2>
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-lg-8 reveal">
+                <div class="accordion" id="accordionFAQ">
+
+                    <!-- 1 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseOne">Apa itu Coding?</button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show"
+                            data-bs-parent="#accordionFAQ">
+                            <div class="accordion-body">Coding adalah proses memberikan perintah kepada komputer.</div>
+                        </div>
+                    </div>
+                    <!-- 2 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseTwo">Apakah pemula bisa belajar?</button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse"
+                            data-bs-parent="#accordionFAQ">
+                            <div class="accordion-body">Sangat bisa, kami dirancang untuk pemula (Zero to Hero).</div>
+                        </div>
+                    </div>
+                    <!-- 3 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseThree">Bahasa pemrograman apa saja yang dipelajari?</button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse"
+                            data-bs-parent="#accordionFAQ">
+                            <div class="accordion-body">HTML, CSS, Bootstrap, JavaScript, Python, dan SQL.</div>
+                        </div>
+                    </div>
+                    <!-- 4 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseFour">Apakah ada latihan soal?</button>
+                        </h2>
+                        <div id="collapseFour" class="accordion-collapse collapse"
+                            data-bs-parent="#accordionFAQ">
+                            <div class="accordion-body">Ya, tersedia latihan soal berdasarkan level kesulitan.</div>
+                        </div>
+                    </div>
+                    <!-- 5 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseFive">Apakah ada pembahasan jawaban?</button>
+                        </h2>
+                        <div id="collapseFive" class="accordion-collapse collapse"
+                            data-bs-parent="#accordionFAQ">
+                            <div class="accordion-body">Ada, setiap beberapa soal akan diberikan pembahasan kode.</div>
+                        </div>
+                    </div>
+                    <!-- 6 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseSix">Apakah bisa diakses gratis?</button>
+                        </h2>
+                        <div id="collapseSix" class="accordion-collapse collapse"
+                            data-bs-parent="#accordionFAQ">
+                            <div class="accordion-body">Ya, platform ini bisa diakses secara gratis.</div>
+                        </div>
+                    </div>
+                    <!-- 7 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseSeven">Apakah materi selalu update?</button>
+                        </h2>
+                        <div id="collapseSeven" class="accordion-collapse collapse"
+                            data-bs-parent="#accordionFAQ">
+                            <div class="accordion-body">Ya, materi akan terus diperbarui mengikuti perkembangan teknologi.</div>
+                        </div>
+                    </div>
+                    <!-- 8 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseEight">Apakah ada level kesulitan?</button>
+                        </h2>
+                        <div id="collapseEight" class="accordion-collapse collapse"
+                            data-bs-parent="#accordionFAQ">
+                            <div class="accordion-body">Ada: Easy, Medium, dan Hard.</div>
+                        </div>
+                    </div>
+                    <!-- 9 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseNine">Apakah ada sertifikat?</button>
+                        </h2>
+                        <div id="collapseNine" class="accordion-collapse collapse"
+                            data-bs-parent="#accordionFAQ">
+                            <div class="accordion-body">Saat ini belum, tetapi akan segera ditambahkan.</div>
+                        </div>
+                    </div>
+                    <!-- 10 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseTen">Apakah bisa belajar lewat HP?</button>
+                        </h2>
+                        <div id="collapseTen" class="accordion-collapse collapse"
+                            data-bs-parent="#accordionFAQ">
+                            <div class="accordion-body">Bisa, platform sudah responsif untuk mobile.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- FOOTER -->
+    <footer class="footer-custom">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold">Code Path</h5>
+                    <p class="small">Platform belajar coding terbaik masa depan.</p>
+                    <div class="social">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6 class="fw-bold">Navigasi</h6>
+                    <ul class="footer-link">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">Tentang</a></li>
+                        <li><a href="#languages">Materi</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6 class="fw-bold">Kontak</h6>
+                    <p class="small"><i class="bi bi-envelope-fill me-2"></i>codepath@email.com</p>
+                </div>
+            </div>
+            <hr class="footer-line">
+            <div class="text-center pb-3">
+                <p class="mb-0 small">&copy; 2026 Code Path. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        //1. TYPE EFFECT
+        const words = ["HTML", "CSS", "JavaScript", "Python", "Bootstrap", "SQL"];
+        let i = 0, j = 0, current = "", deleting = false;
+
+        function typeEffect() {
+            const el = document.querySelector(".typing");
+            if (!el) return;
+
+            if (!deleting && j <= words[i].length) {
+                current = words[i].substring(0, j++);
+            } else if (deleting && j >= 0) {
+                current = words[i].substring(0, j--);
+            }
+
+            el.textContent = current;
+
+            if (j == words[i].length) {
+                deleting = true;
+                setTimeout(typeEffect, 1500);
+                return;
+            }
+
+            if (j == 0) {
+                deleting = false;
+                i = (i + 1) % words.length;
+            }
+
+            setTimeout(typeEffect, deleting ? 50 : 100);
+        }
+        document.addEventListener('DOMContentLoaded', typeEffect);
+
+        // 2. NAVBAR SCROLL
+        window.addEventListener("scroll", function () {
+            const navbar = document.querySelector(".custom-navbar");
+            if (navbar) {
+                navbar.classList.toggle("scrolled", window.scrollY > 50);
+            }
+        });
+
+        // 3. COUNTER ANIMATION
+        const statsSection = document.querySelector('.stats-section');
+        const counters = document.querySelectorAll('.counter');
+        let started = false;
+
+        const startCounters = () => {
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const speed = 200;
+                const updateCount = () => {
+                    const count = +counter.innerText;
+                    const inc = target / speed;
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + inc);
+                        setTimeout(updateCount, 20);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                updateCount();
+            });
+        };
+
+        // 4. SCROLL REVEAL
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    if (entry.target.classList.contains('stats-section') && !started) {
+                        startCounters();
+                        started = true;
+                    }
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        if (statsSection) observer.observe(statsSection);
+
+        // 5. DYNAMIC ACTIVE NAVBAR
+        function updateActiveNavbar() {
+            const navLinks = document.querySelectorAll('.nav-link');
+            const currentPath = window.location.pathname.split('/').pop() || 'index.html';
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                const href = link.getAttribute('href');
+
+                // Set active if href matches the current HTML file, or if it's the home link on index.html
+                if (href === currentPath || (currentPath === 'index.html' && href === '#home') || href.includes(currentPath)) {
+                    link.classList.add('active');
+                }
+            });
+        }
+        document.addEventListener('DOMContentLoaded', updateActiveNavbar);
+     </script>
+   </body>
+</html>

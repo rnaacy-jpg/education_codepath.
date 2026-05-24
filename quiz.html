@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Code Path</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<link href="stylequiz.css" rel="stylesheet">
+   </head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar custom-navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#home">Code Path</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navmenu">
+            <!-- Menggunakan class nav-pill sesuai CSS -->
+            <div class="nav-pill">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="materi-pembelajaran.html">Materi</a>
+                <a class="nav-link active" href="quiz.html">Quiz</a>
+                <a class="nav-link" href="profil.html">
+                    <i class="bi bi-person-circle"></i> Profil
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+<br>
+<br>
+<div class="container py-4">
+    <!-- TITLE -->
+    <div class="main-title">
+        <h2>MATERI QUIZ</h2>
+        <p class="subjudul w-75 mx-auto">Pilih topik untuk mulai uji kemampuan codingmu</p>
+    </div>
+    <!-- MENU -->
+    <div id="topic-menu">
+        <div class="row g-4 mt-3">
+            <!-- HTML -->
+            <div class="col-lg-4 col-md-6">
+                <div class="topic-card html-card">
+                    <i class="fab fa-html5"></i>
+                    <h2>HTML</h2>
+                    <div class="level-group">
+                        <button onclick="startQuiz(15)">EASY</button>
+                        <button onclick="startQuiz(25)">MEDIUM</button>
+                        <button onclick="startQuiz(35)">HARD</button>
+                    </div>
+                </div>
+            </div>
+            <!-- CSS -->
+            <div class="col-lg-4 col-md-6">
+                <div class="topic-card css-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <h2>CSS</h2>
+                    <div class="level-group">
+                        <button onclick="startQuiz(15)">EASY</button>
+                        <button onclick="startQuiz(25)">MEDIUM</button>
+                        <button onclick="startQuiz(35)">HARD</button>
+                    </div>
+                </div>
+            </div>
+            <!-- BOOTSTRAP -->
+            <div class="col-lg-4 col-md-6">
+                <div class="topic-card bootstrap-card">
+                    <i class="fab fa-bootstrap"></i>
+                    <h2>BOOTSTRAP</h2>
+                    <div class="level-group">
+                        <button onclick="startQuiz(15)">EASY</button>
+                        <button onclick="startQuiz(25)">MEDIUM</button>
+                        <button onclick="startQuiz(35)">HARD</button>
+                    </div>
+                </div>
+            </div>
+            <!-- JS -->
+            <div class="col-lg-4 col-md-6">
+                <div class="topic-card js-card">
+                    <i class="fab fa-js"></i>
+                    <h2>JAVASCRIPT</h2>
+                    <div class="level-group">
+                        <button onclick="startQuiz(15)">EASY</button>
+                        <button onclick="startQuiz(25)">MEDIUM</button>
+                        <button onclick="startQuiz(35)">HARD</button>
+                    </div>
+                </div>
+            </div>
+            <!-- PYTHON -->
+            <div class="col-lg-4 col-md-6">
+                <div class="topic-card python-card">
+                    <i class="fab fa-python"></i>
+                    <h2>PYTHON</h2>
+                    <div class="level-group">
+                        <button onclick="startQuiz(15)">EASY</button>
+                        <button onclick="startQuiz(25)">MEDIUM</button>
+                        <button onclick="startQuiz(35)">HARD</button>
+                    </div>
+                </div>
+            </div>
+            <!-- SQL -->
+            <div class="col-lg-4 col-md-6">
+                <div class="topic-card sql-card">
+                    <i class="fas fa-database"></i>
+                    <h2>SQL</h2>
+                    <div class="level-group">
+                        <button onclick="startQuiz(15)">EASY</button>
+                        <button onclick="startQuiz(25)">MEDIUM</button>
+                        <button onclick="startQuiz(35)">HARD</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- QUIZ -->
+    <div id="quiz-area" class="quiz-box">
+        <div class="quiz-container">
+            <h4 id="progress"></h4>
+            <h3 id="qtext"></h3>
+            <div id="codebox" class="code-block hidden">
+                <code id="code"></code>
+            </div>
+            <div id="opt"></div>
+        </div>
+    </div>
+    <!-- RESULT -->
+    <div id="result" class="result-box text-center mt-5">
+        <h1>HASIL QUIZ</h1>
+        <h2 id="score"></h2>
+        <button class="back-btn" onclick="backMenu()">
+            Kembali ke Menu
+        </button>
+    </div>
+</div>
+<!-- FOOTER -->
+<footer class="footer-custom">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <h5 class="fw-bold">Code Path</h5>
+                <p class="small">Platform belajar coding terbaik masa depan.</p>
+                <div class="social">
+                <a href="#"><i class="bi bi-facebook"></i></a>
+                <a href="#"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h6 class="fw-bold">Navigasi</h6>
+                <ul class="footer-link">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#languages">Materi</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h6 class="fw-bold">Kontak</h6>
+                <p class="small"><i class="bi bi-envelope-fill me-2"></i>codepath@email.com</p>
+            </div>
+        </div>
+        <hr class="footer-line">
+        <div class="text-center pb-3">
+            <p class="mb-0 small">&copy; 2026 Code Path. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<script>
+
+let questions=[];
+let i=0;
+let score=0;
+
+/* SOAL BIASA */
+const normalQuestions = [
+
+{q:"HTML digunakan untuk?",o:["Struktur web","Database","Server","Game"],a:0},
+{q:"CSS digunakan untuk?",o:["Style","Database","Server","OS"],a:0},
+{q:"JavaScript digunakan untuk?",o:["Interaktif","Database","Server","OS"],a:0},
+{q:"Tag heading?",o:["h1","div","span","p"],a:0},
+{q:"Tag gambar?",o:["img","pic","src","photo"],a:0},
+{q:"Property warna CSS?",o:["color","font","display","size"],a:0},
+{q:"Bootstrap adalah?",o:["Framework","Server","Database","OS"],a:0},
+{q:"Python termasuk?",o:["Programming language","Database","Server","Browser"],a:0},
+{q:"SQL digunakan untuk?",o:["Database","Style","Game","AI"],a:0},
+{q:"Tag link HTML?",o:["a","linker","go","href"],a:0}
+
+];
+
+/* 5 SOAL TERAKHIR KODE */
+
+const codeQuestions = [
+
+{
+type:"code",
+q:"Apa output kode berikut?",
+code:`<h1>Hello</h1>`,
+o:["Hello","h1","Error","Kosong"],
+a:0
+},
+
+{
+type:"code",
+q:"Apa fungsi kode berikut?",
+code:`color: red;`,
+o:["Mengubah warna teks","Mengubah ukuran","Membuat border","Membuat animasi"],
+a:0
+},
+
+{
+type:"code",
+q:"Apa output kode berikut?",
+code:`console.log("Hai")`,
+o:["Hai","Error","Kosong","Alert"],
+a:0
+},
+
+{
+type:"code",
+q:"Apa fungsi kode berikut?",
+code:`print("Python")`,
+o:["Menampilkan teks","Menghapus teks","Mengulang","Membuat variabel"],
+a:0
+},
+
+{
+type:"code",
+q:"Apa fungsi query berikut?",
+code:`SELECT * FROM users`,
+o:["Mengambil data","Menghapus data","Menambah data","Mengedit data"],
+a:0
+}
+
+];
+
+/* START QUIZ */
+
+function startQuiz(total){
+
+    document.getElementById("topic-menu").style.display="none";
+
+    document.getElementById("quiz-area").style.display="block";
+
+    questions=[];
+
+    let normalCount = total - 5;
+
+    for(let x=0;x<normalCount;x++){
+
+        questions.push(
+            normalQuestions[
+                Math.floor(Math.random()*normalQuestions.length)
+            ]
+        );
+
+    }
+
+    for(let x=0;x<5;x++){
+
+        questions.push(codeQuestions[x]);
+
+    }
+
+    i=0;
+    score=0;
+
+    render();
+
+}
+
+/* TAMPILKAN SOAL */
+
+function render(){
+
+    let q=questions[i];
+
+    document.getElementById("progress").innerText=
+    "Soal "+(i+1)+" / "+questions.length;
+
+    document.getElementById("qtext").innerText=q.q;
+
+    let codeBox=document.getElementById("codebox");
+
+    if(q.type==="code"){
+
+        codeBox.classList.remove("hidden");
+
+        document.getElementById("code").innerText=q.code;
+
+    }else{
+
+        codeBox.classList.add("hidden");
+
+    }
+
+    let opt=document.getElementById("opt");
+
+    opt.innerHTML="";
+
+    q.o.forEach((v,idx)=>{
+
+        let b=document.createElement("button");
+
+        b.className="option-btn btn btn-light";
+
+        b.innerText=v;
+
+        b.onclick=()=>check(idx,b);
+
+        opt.appendChild(b);
+
+    });
+
+}
+
+/* CEK JAWABAN */
+
+function check(idx,b){
+
+    if(idx===questions[i].a){
+
+        score++;
+
+        b.classList.add("correct");
+
+    }else{
+
+        b.classList.add("wrong");
+
+    }
+
+    setTimeout(()=>{
+
+        i++;
+
+        if(i<questions.length){
+
+            render();
+
+        }else{
+
+            finish();
+
+        }
+
+    },500);
+
+}
+
+/* HASIL */
+
+function finish(){
+
+    document.getElementById("quiz-area").style.display="none";
+
+    document.getElementById("result").style.display="block";
+
+    document.getElementById("score").innerText=
+    score+" / "+questions.length;
+
+}
+
+/* KEMBALI MENU */
+
+function backMenu(){
+
+    document.getElementById("result").style.display="none";
+
+    document.getElementById("topic-menu").style.display="block";
+
+}
+
+    </script>
+   </body>
+</html>

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Path - Belajar Coding Interaktif</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+   <!-- External CSS -->
+   <link href="stylemteri.css" rel="stylesheet">
+   <script src="js/mterijs.js"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar custom-navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#Video_pembelajaran.html">Code Path</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navmenu">
+            <!-- Menggunakan class nav-pill sesuai CSS -->
+            <div class="nav-pill">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link active" href="materi-pembelajaran.html">Materi</a>
+                <a class="nav-link" href="quiz.html">Quiz</a>
+                <a class="nav-link" href="profil.html">
+                <i class="bi bi-person-circle"></i> Profil
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+<br>
+<!-- HALAMAN 1: DAFTAR MATERI -->
+<div id="halaman-list" class="container py-5">
+    <div class="text-center mb-5">
+        <h1 class="fw-bold mb-3">Jelajahi Dunia Coding</h1>
+        <p class="subjudul w-75 mx-auto">Pilih topik yang ingin Anda pelajari. Materi lengkap dengan video panduan langkah demi langkah.</p>
+    </div>
+    <div class="row g-4">
+        <!-- HTML -->
+        <div class="col-md-4 col-sm-6">
+            <div class="materi-card" data-topic="html" onclick="bukaMateri('html')">
+                <div class="card-header-bg"><i class="bi bi-filetype-html"></i></div>
+                <div class="card-body">
+                    <h5 class="fw-bold">HTML </h5>
+                    <p class="text-muted small">Struktur dasar website</p>
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <span class="badge bg-light text-dark border">6 Video</span>
+                        <span class="text-primary fw-bold small">Mulai <i class="bi bi-arrow-right-circle"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- CSS -->
+        <div class="col-md-4 col-sm-6">
+            <div class="materi-card" data-topic="css" onclick="bukaMateri('css')">
+                <div class="card-header-bg"><i class="bi bi-palette2"></i></div>
+                <div class="card-body">
+                    <h5 class="fw-bold">CSS </h5>
+                    <p class="text-muted small">Desain & styling visual</p>
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <span class="badge bg-light text-dark border">6 Video</span>
+                        <span class="text-primary fw-bold small">Mulai <i class="bi bi-arrow-right-circle"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Bootstrap -->
+        <div class="col-md-4 col-sm-6">
+            <div class="materi-card" data-topic="bootstrap" onclick="bukaMateri('bootstrap')">
+                <div class="card-header-bg"><i class="bi bi-bootstrap-fill"></i></div>
+                <div class="card-body">
+                    <h5 class="fw-bold">Bootstrap </h5>
+                    <p class="text-muted small">Framework frontend responsif</p>
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <span class="badge bg-light text-dark border">6 Video</span>
+                        <span class="text-primary fw-bold small">Mulai <i class="bi bi-arrow-right-circle"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- JS -->
+        <div class="col-md-4 col-sm-6">
+            <div class="materi-card" data-topic="js" onclick="bukaMateri('js')">
+                <div class="card-header-bg"><i class="bi bi-filetype-js"></i></div>
+                <div class="card-body">
+                    <h5 class="fw-bold">JavaScript</h5>
+                    <p class="text-muted small">Logika pemrograman web</p>
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <span class="badge bg-light text-dark border">6 Video</span>
+                        <span class="text-primary fw-bold small">Mulai <i class="bi bi-arrow-right-circle"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Python -->
+        <div class="col-md-4 col-sm-6">
+            <div class="materi-card" data-topic="python" onclick="bukaMateri('python')">
+                <div class="card-header-bg"><i class="bi bi-filetype-py"></i></div> 
+                <div class="card-body">
+                    <h5 class="fw-bold">Python</h5>
+                    <p class="text-muted small">Backend & Data Science</p>
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <span class="badge bg-light text-dark border">6 Video</span>
+                        <span class="text-primary fw-bold small">Mulai <i class="bi bi-filetype-py"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- SQL -->
+        <div class="col-md-4 col-sm-6">
+            <div class="materi-card" data-topic="sql" onclick="bukaMateri('sql')">
+                <div class="card-header-bg"><i class="bi bi-database"></i></div>
+                <div class="card-body">
+                    <h5 class="fw-bold">SQL</h5>
+                    <p class="text-muted small">Manajemen Database</p>
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <span class="badge bg-light text-dark border">6 Video</span>
+                        <span class="text-primary fw-bold small">Mulai <i class="bi bi-arrow-right-circle"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- HALAMAN 2: DETAIL & PLAYLIST -->
+<div id="halaman-detail" class="container pb-5">
+    <button class="btn btn-back mb-3" onclick="kembaliKeList()">
+        <i class="bi bi-arrow-left"></i> Kembali ke Daftar
+    </button>
+    <!-- Header Materi -->
+    <div class="detail-header">
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <span class="badge bg-white text-primary mb-2 px-3 py-2 rounded-pill shadow-sm">Kursus Gratis</span>
+                <h1 class="fw-bold mb-2" id="header-judul">Judul Materi</h1>
+                <p class="opacity-75 mb-0" id="header-deskripsi">Deskripsi singkat materi akan muncul di sini.</p>
+            </div>
+            <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                <div class="d-inline-block bg-white bg-opacity-20 p-3 rounded-3 backdrop-blur">
+                    <div class="h5 mb-1 fw-bold"><span id="total-video">0</span> Video</div>
+                    <small>Level Pemula</small>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <!-- Placeholder Video -->
+        <div class="col-lg-8 mb-4">
+            <!-- Placeholder  -->
+            <div class="video-placeholder">
+                <i class="bi bi-youtube display-4 mb-3"></i>
+                <h4>Video akan dibuka di tab baru</h4>
+                <p class="text-muted">Silakan pilih judul materi di sebelah kanan untuk menonton video langsung di YouTube.</p>
+            </div>
+        </div>
+        <!-- Playlist Link -->
+        <div class="col-lg-4">
+            <div class="playlist-box">
+                <h5 class="fw-bold mb-3 ps-2 border-bottom pb-2"><i class="bi bi-list-ul me-2"></i>Daftar Materi</h5>
+                <div id="playlist-container">
+                    <!-- Item playlist akan di-generate JS sebagai Link -->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+ <!-- FOOTER -->
+<footer class="footer-custom">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <h5 class="fw-bold">Code Path</h5>
+                <p class="small">Platform belajar coding terbaik masa depan.</p>
+                <div class="social">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h6 class="fw-bold">Navigasi</h6>
+                <ul class="footer-link">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#languages">Materi</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h6 class="fw-bold">Kontak</h6>
+                <p class="small"><i class="bi bi-envelope-fill me-2"></i>codepath@email.com</p>
+            </div>
+        </div>
+        <hr class="footer-line">
+        <div class="text-center pb-3">
+            <p class="mb-0 small">&copy; 2026 Code Path. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+<script>
+    // --- DATA KURSUS LENGKAP ---
+    const dataKursus = {
+        'html': {
+            judul: 'Mastering HTML 5',
+            deskripsi: 'Pelajari bagaimana membangun struktur website dari dasar hingga mahir. Materi mencakup paragraf, heading, list, link, dan gambar.',
+            videos: [
+                { id: '0oA1Z6UKM5M', judul: '1. Apa Itu HTML?' },
+                { id: 'qwKm_7GmgBU', judul: '2. Membuat Paragraf' },
+                { id: 'bzlxN3GVWR8', judul: '3. Fungsi Heading H1-H6' },
+                { id: 'Y379HgKK-9I', judul: '4. Tag UL dan OL (List)' },
+                { id: 'WW5pbM-IYCg', judul: '5. Membuat Hyperlink' },
+                { id: 'CfJhUylhXiY', judul: '6. Memasukkan Gambar' }
+            ]
+        },
+        'css': {
+            judul: 'CSS Styling Modern',
+            deskripsi: 'Ubah tampilan website menjadi cantik dan profesional dengan CSS. Pelajari selector, properti, font, dan hover effect.',
+            videos: [
+                { id: 'V-DD30lGAL0', judul: '1. Pengenalan CSS' },
+                { id: '8NpcAcSmRU8', judul: '2. Properti dan Selector' },
+                { id: '_ryPm4FGwus', judul: '3. Group Selector' },
+                { id: 'PK8LfL39vAw', judul: '4. Selector Spesifik' },
+                { id: 'dNBpp3MYvVs', judul: '5. Hover Effect CSS' },
+                { id: 'U_PPCMbkv90', judul: '6. Mengubah Font' }
+            ]
+        },
+        'bootstrap': {
+            judul: 'Bootstrap 5 Framework',
+            deskripsi: 'Framework CSS paling populer untuk membuat layout responsif dengan cepat. Pelajari instalasi, grid, dan komponen.',
+            videos: [
+                { id: 'Xqhos6mvsX8', judul: '1. Apa itu Bootstrap?' },
+                { id: 'Q8RnRg31SMA', judul: '2. Cara Instalasi' },
+                { id: 'DIuhQ3Bun94', judul: '3. Heading & Typography' },
+                { id: 'Y-7XFuHJ4HI', judul: '4. Paragraf Style' },
+                { id: '8X6c6G3iH6Y', judul: '5. Font Styling Lanjutan' },
+                { id: '4ajukX__JWE', judul: '6. Komponen Dasar' }
+            ]
+        },
+        'js': {
+            judul: 'JavaScript untuk Pemula',
+            deskripsi: 'Buat website menjadi hidup dan interaktif. Pelajari variabel, tipe data, output, logika if/else, dan manipulasi string.',
+            videos: [
+                { id: 'M8tWAs2VJ7s', judul: '1. Apa itu JavaScript?' },
+                { id: 'VkvU7AJuYRY', judul: '2. Koneksi HTML & JS' },
+                { id: 'fP2ZQ6MT-3s', judul: '3. Menampilkan Output' },
+                { id: 'dBrPskchsyE', judul: '4. Variabel & Tipe Data' },
+                { id: 'mT4mY8VMQpE', judul: '5. Operator String' },
+                { id: 'ZxEv-DWJ840', judul: '6. Logika Else If' }
+            ]
+        },
+        'python': {
+            judul: 'Python Programming',
+            deskripsi: 'Bahasa pemrograman serbaguna. Mulai dari variabel, input data user, perhitungan matematika, hingga pengenalan string.',
+            videos: [
+                { id: 'iA8lLwmtKQM', judul: '1. Pengenalan Python' },
+                { id: 'gxmTFXfrMzk', judul: '2. Mengenal Variabel' },
+                { id: 'b3X0CH98Y9g', judul: '3. Tipe Data Dasar' },
+                { id: 'Ar1xxIsyuvI', judul: '4. Input Data User' },
+                { id: 'SmiUsrGTnpY', judul: '5. Latihan Perhitungan' },
+                { id: 'fhAEh1Z9YuY', judul: '6. Pengenalan String' }
+            ]
+        },
+        'sql': {
+            judul: 'Database & SQL',
+            deskripsi: 'Kelola data dengan SQL. Pelajari cara instalasi, membuat schema, table, insert data, dan menghapus data.',
+            videos: [
+                { id: 'YdPSWeftT0Y', judul: '1. Konsep Database' },
+                { id: 'z9YDPN__cc4', judul: '2. Cara Instal SQL' },
+                { id: 'e0xA-u0rEv8', judul: '3. Schema Database' },
+                { id: 'e0xA-u0rEv8', judul: '4. Create Table' },
+                { id: 'gzfcQZb0RgI', judul: '5. Insert Data' },
+                { id: 'MyE0pckgYNo', judul: '6. Delete Data' }
+            ]
+        }
+    };
+
+    // --- FUNGSI UTAMA ---
+
+    function bukaMateri(kode) {
+        const data = dataKursus[kode];
+        
+        if (!data) {
+            console.error("Data tidak ditemukan untuk kode:", kode);
+            return;
+        }
+
+        // 1. Set Header Info
+        document.getElementById('header-judul').innerText = data.judul;
+        document.getElementById('header-deskripsi').innerText = data.deskripsi;
+        document.getElementById('total-video').innerText = data.videos.length;
+
+        // 2. Build Playlist
+        const playlistContainer = document.getElementById('playlist-container');
+        playlistContainer.innerHTML = ''; // Reset playlist
+
+        data.videos.forEach((vid, index) => {
+            // PERUBAHAN PENTING: Membuat elemen <a> (Link) bukan <div>
+            const link = document.createElement('a');
+            link.className = 'playlist-item';
+            
+            // Membuat URL lengkap ke YouTube
+            const youtubeUrl = `https://www.youtube.com/watch?v=${vid.id}`;
+            
+            // Set atribut link
+            link.href = youtubeUrl;
+            link.target = "_blank"; // Membuka di tab baru
+            link.rel = "noopener noreferrer"; // Keamanan standar
+            
+            // Isi HTML di dalam link
+            link.innerHTML = `
+                <span class="playlist-number">${index + 1}</span>
+                <div class="playlist-text">
+                    <h6>${vid.judul}</h6>
+                </div>
+                <i class="bi bi-box-arrow-up-right external-icon"></i>
+            `;
+            
+            // Masukkan ke container (Tidak perlu onclick lagi karena sudah pakai href)
+            playlistContainer.appendChild(link);
+        });
+
+        // 3. Switch View
+        document.getElementById('halaman-list').style.display = 'none';
+        document.getElementById('halaman-detail').style.display = 'block';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function kembaliKeList() {
+        // Switch view
+        document.getElementById('halaman-detail').style.display = 'none';
+        document.getElementById('halaman-list').style.display = 'block';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+      </script>
+    </body>
+</html>
